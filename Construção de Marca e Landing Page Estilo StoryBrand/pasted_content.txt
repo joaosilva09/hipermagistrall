@@ -1,0 +1,123 @@
+Você é um especialista sênior em design e desenvolvimento web, com foco em usabilidade, performance, storytelling e conversão. Preciso que crie um site profissional, moderno e completo para uma farmácia de manipulação magistral, com forte apelo visual e comunicação clara, acolhedora e confiável.
+
+📌 Objetivo do Site:
+Apresentar a marca como referência no setor magistral com um tom premium e acessível.
+
+Inspirar confiança com um design clean e moderno, que remeta a tecnologia, cuidado, saúde e bem-estar.
+
+Oferecer navegação intuitiva, conteúdo informativo e fluxos otimizados de contato, pedidos e acompanhamento de receitas.
+
+🧱 Estrutura do Site (Seções obrigatórias):
+Header fixo com CTA
+
+Logo
+
+Menu com rolagem suave: Home | Sobre | Serviços | Como Funciona | Receitas Online | Contato
+
+Botão “Solicitar Receita” e “Fale com Farmacêutico” visível
+
+Seção Hero (Estilo Apple/Airbnb)
+
+Imagem/vídeo imersivo de laboratório ou manipulação
+
+Frase de impacto: “Ciência, cuidado e precisão em cada fórmula.”
+
+CTA destacado com botão interativo: “Enviar Receita”
+
+Sobre a Farmácia
+
+História, missão, diferenciais e equipe farmacêutica
+
+Selo da Anvisa e certificações de qualidade
+
+Serviços Oferecidos
+
+Manipulação de medicamentos (humano e veterinário)
+
+Dermocosméticos e estética magistral
+
+Suplementos e fitoterápicos personalizados
+
+Formulários para cada categoria (UX fluida)
+
+Como Funciona / Jornada do Cliente
+
+Infográfico ou animação com etapas:
+
+Envio da receita
+
+Análise farmacêutica
+
+Produção personalizada
+
+Entrega com rastreio
+
+FAQs integradas
+
+Destaques com Prova Social
+
+Avaliações reais (Google/WhatsApp)
+
+Depoimentos em carrossel
+
+Vídeos de bastidores e clientes
+
+Área de Receita Online
+
+Upload de receita com formulário inteligente
+
+Captura automática de dados do cliente
+
+Aviso legal sobre receita controlada
+
+Blog/Conteúdo Educativo
+
+SEO forte com artigos sobre saúde, fórmulas, bem-estar
+
+Dicas da farmacêutica e atualizações sobre tratamentos
+
+Contato / Localização
+
+Mapa interativo
+
+WhatsApp, telefone, formulário com resposta automática
+
+Integração com CRM (ex: Kommo)
+
+Rodapé com Links Rápidos
+
+Redes sociais, termos, política de privacidade, LGPD, CNPJ
+
+🎨 Diretrizes de Design:
+Estilo visual clean, profissional e acessível (referência: Apple, Airbnb, Clinique)
+
+Cores suaves (branco, verde-claro, azul-higiene, detalhes em dourado ou prata)
+
+Tipografia legível e elegante (Sans-serif refinada)
+
+Ilustrações vetoriais combinadas com fotos reais (laboratório, equipe, produtos)
+
+Microinterações: hover animado, botão com feedback visual, rolagem fluida
+
+💡 Funcionalidades Técnicas Esperadas:
+Layout responsivo (mobile-first)
+
+Otimização para SEO e Core Web Vitals
+
+Formulários com validação e feedback
+
+Integração com WhatsApp, Google Maps e CRM
+
+Painel administrativo simples (WordPress, Webflow, Next.js ou similar)
+
+Preparado para escalabilidade com blog, área de login e e-commerce futuramente
+
+🧠 Inspirações e Referências:
+https://www.apple.com
+
+https://www.airbnb.com
+
+[Farmácias de Manipulação Premium nacionais como Época ou Manipulaê]
+
+✅ Resultado Esperado:
+Um site institucional e comercial elegante, confiável e com usabilidade excelente, que transmita autoridade no ramo magistral e seja a porta de entrada para novos clientes, médicos prescritores e pacientes.
